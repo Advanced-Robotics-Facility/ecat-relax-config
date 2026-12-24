@@ -1,0 +1,32 @@
+definitions:
+  - &idle_ctrl_mode 0x00
+ 
+relax_arm1_joint0:
+  motor_type: ADVRF 
+  brake_present: true
+  control_mode: *idle_ctrl_mode
+  
+relax_arm1_joint1:
+  motor_type: ADVRF 
+  brake_present: true 
+  control_mode: *idle_ctrl_mode
+
+relax_arm1_joint2:
+  motor_type: ADVRF 
+  brake_present: true
+  control_mode: *idle_ctrl_mode
+  
+relax_arm1_joint3:
+  motor_type: ADVRF 
+  brake_present: true
+  control_mode: *idle_ctrl_mode
+
+relax_arm1_joint4:
+  motor_type: ADVRF 
+  brake_present: true
+  control_mode: *idle_ctrl_mode
+
+relax_arm1_joint5:
+  motor_type: ADVRF
+  brake_present: true
+  control_mode: *idle_ctrl_mode

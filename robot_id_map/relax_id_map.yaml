@@ -1,0 +1,8 @@
+# Provisional IDs from the ROS 2 simulation. Verify on hardware.
+joint_map:
+  11: relax_arm1_joint0
+  12: relax_arm1_joint1
+  13: relax_arm1_joint2
+  14: relax_arm1_joint3
+  15: relax_arm1_joint4
+  16: relax_arm1_joint5

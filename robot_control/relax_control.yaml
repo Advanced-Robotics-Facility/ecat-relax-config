@@ -1,0 +1,11 @@
+trajectory:
+  type: sine #spline, smoother, step, sine, stair, chirp
+  frequency: 0.3
+  repeat: 500
+  
+motor:
+  config_path: ${PWD}/motor/relax_idle.yaml
+  id: [11, 12, 13, 14, 15, 16]
+  set_point:  {position: 1.0, velocity: 2.0, torque: 10.0, current: 2} #rad,rad/s,Nm,A
+  homing: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  trajectory: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

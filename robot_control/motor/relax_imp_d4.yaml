@@ -1,0 +1,33 @@
+definitions:
+  - &imp_ctrl_mode 0xD4
+  - &imp_d4_gains [1000.0,10.0,1.0,0.007,0.6]
+
+relax_arm1_joint0:
+  motor_type: ADVRF 
+  control_mode: *imp_ctrl_mode
+  gains: *imp_d4_gains
+
+relax_arm1_joint1:
+  motor_type: ADVRF 
+  control_mode: *imp_ctrl_mode
+  gains: *imp_d4_gains
+
+relax_arm1_joint2:
+  motor_type: ADVRF 
+  control_mode: *imp_ctrl_mode
+  gains: *imp_d4_gains
+  
+relax_arm1_joint3:
+  motor_type: ADVRF 
+  control_mode: *imp_ctrl_mode
+  gains: *imp_d4_gains
+
+relax_arm1_joint4:
+  motor_type: ADVRF 
+  control_mode: *imp_ctrl_mode
+  gains: *imp_d4_gains
+
+relax_arm1_joint5:
+  motor_type: ADVRF 
+  control_mode: *imp_ctrl_mode
+  gains: *imp_d4_gains
