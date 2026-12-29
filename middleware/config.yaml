@@ -1,0 +1,37 @@
+version: 1
+
+robot:
+  name: relax
+  namespace: advrf
+
+runtime:
+  publishers_hz: 1000
+  subscribers_hz: 0 # 0 = non-periodic
+  service_hz: 0 # 0 = non-periodic
+
+discovery:
+  mode: scan
+  scan_duration_ms: 200
+
+zenoh:
+  wire_format: rmw_zenoh # ros2cdr / protobuf
+  session_config: zenoh/zenoh_client.json5
+  service:
+    transport: shm 
+
+dds:
+  domain: 42
+  declare_to_ros: true
+  service:
+    transport: shm
+  qos:
+    state:
+      reliability: reliable
+      durability: volatile
+      history: keep_last
+      depth: 10
+    command:
+      reliability: best_effort
+      durability: volatile
+      history: keep_last
+      depth: 10

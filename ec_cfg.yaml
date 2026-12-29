@@ -12,3 +12,5 @@ robot:
   robot_id_map_path: &robot_id_map_path '${PWD}/robot_id_map/relax_id_map.yaml'
   robot_control_path: ${PWD}/robot_control/relax_control.yaml
 
+middleware:
+  folder: '${PWD}/middleware/'

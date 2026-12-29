@@ -3,7 +3,7 @@ ec_board_ctrl:
   # if NO eth_iface is defined use env ECAT_ETH_IFACE
   #eth_iface: eth0
   #eth_iface: enp29s0
-  eth_iface: enp7s0
+  eth_iface: enp130s0
   #sync_cycle_time_ns: 2000000
   sync_cycle_time_ns: 1000000
   #sync_cycle_time_ns: 500000
